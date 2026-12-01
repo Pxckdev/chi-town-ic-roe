@@ -27,28 +27,28 @@
 
 window.ROE = {
   // ----- Background -----
-  backgroundImage: "banner.jpg",
+  backgroundImage: "banner.png",
   backgroundVideo: "",      // or put an .mp4 here (next to index.html) to use a video instead
   backgroundBlur: 22,       // how blurry: 0 = sharp, 20 = soft, 40 = very blurry
   backgroundDarkness: 0.6,  // how dark: 0 = full brightness, 0.6 = dim, 0.9 = almost black
   snow: true,               // slow falling snow: true or false
 
   // ----- Top of the page -----
-  pageTitle: "CRP:NG | Illegal Civilian ROE",
-  kicker: "CRP:NG · ILLEGAL CIVILIANS",
+  pageTitle: "Chi-Town Roleplay | Illegal Civilian ROE",
+  kicker: "CT:RP · ILLEGAL CIVILIANS",
   title: "Illegal Civilian ROE",
-  tagline: "Chicago Roleplay · New Generation",
-  subtitle: "Requirements, guidelines and rules of engagement for the CRP:NG Illegal Civilian Scheme.",
+  tagline: "Chi-Town Roleplay",
+  subtitle: "Requirements, guidelines and rules of engagement for the CT:RP Illegal Civilian Scheme.",
 
   // Small facts under the title. Delete them all (stats: []) to hide this row.
   stats: [
-    { value: "4 / 7", label: "attacks per week (T1 / T2)" },
-    { value: "12h", label: "player cooldown" },
-    { value: "3 min", label: "clips" },
+    { value: "4 / 7", label: "Attacks Per Week (T1 / T2)" },
+    { value: "12h", label: "Player Cooldown" },
+    { value: "3 Minute", label: "Clip Requirement" },
   ],
 
   // ----- Bottom of the page -----
-  footerNote: "Chicago Roleplay: New Generation · Illegal Civilian Management has final discretion.",
+  footerNote: "Chi-Town Roleplay · Illegal Civilian Management has final discretion.",
   footerLinks: [
     { label: "Server Guidelines", url: "https://pxckdev.github.io/chicago-server-guidelines/" },
     { label: "Faction ROE", url: "https://pxckdev.github.io/chicago-faction-roe/" },
